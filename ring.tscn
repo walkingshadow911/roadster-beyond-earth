@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://ring.gd" id="1_ring"]
+[ext_resource type="Texture2D" path="res://assets/ring.png" id="2_picture"]
+
+[node name="Ring" type="Area2D"]
+script = ExtResource("1_ring")
+picture = ExtResource("2_picture")

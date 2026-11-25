@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://bx2ykpexjapmv"]
+
+[ext_resource type="Texture2D" uid="uid://cmjeqm87h5ndv" path="res://frontWheel.png" id="1_cdona"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_tyre"]
+friction = 1.5
+bounce = 0.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ygwad"]
+radius = 20.0
+
+[node name="RigidBody2D" type="RigidBody2D" unique_id=1734425763]
+mass = 2.0
+physics_material_override = SubResource("PhysicsMaterial_tyre")
+gravity_scale = 1.0
+linear_damp_mode = 1
+linear_damp = 0.1
+angular_damp_mode = 1
+angular_damp = 0.5
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1249811054]
+scale = Vector2(0.0408, 0.0408)
+texture = ExtResource("1_cdona")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=728129714]
+shape = SubResource("CircleShape2D_ygwad")

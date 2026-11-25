@@ -1,0 +1,140 @@
+ROADSTER: STORY TRACK
+
+THE STORY IN ONE BREATH
+Earth is dying. The sun is dark and angry, the sky is smoke, the roads are broken.
+You are the last Roadster. At the far end of the old highway a portal hangs in the sky. It is the only way off the planet.
+Ten stretches of road stand in the way. Each one breaks the road in a new way and makes you use a different part of the car.
+At the very end you launch off the last ramp and fly through the portal. It takes you to Adrian, the next world.
+There is one portal, and it is at the end.
+-
+HOW IT PLAYS
+- The story is a fixed list of chapters, one after another. Each chapter is one hand-made piece of road with generated hills between.
+- A chapter teaches one thing, tests it, then moves on. Later chapters mix what you learned.
+- At the start of each chapter a title card fades in for about 3 seconds: the chapter number, its name and one line of story. Play does not stop.
+- When you die, you restart at the start of that chapter, with full battery and full nitrogen. The title card shows again.
+- Flying through the portal ends Earth and starts Adrian. The endless track carries on after the story.
+
+THE CHAPTERS (each card: NAME, then the line shown on screen)
+
+0. INTRO CARD (before chapter 1, once)
+   EARTH IS DYING
+   "You are the last hope. Drive into the wormhole ‘they’ left for us."  (typed letter by letter, with a key tick)
+
+1. COLD START
+   "The battery is cold, but the road still remembers you. Gather what you can."
+   The road is old but whole. Gentle hills, batteries and nitrogen tanks on the way.
+   Teaches: drive, brake, pickups.
+   Build: nothing new (uses what exists). A lesson line near the first orb: "Grab the glowing orbs."
+
+2. THE BROKEN BRIDGE
+   "The old bridge fell in the first storm. Speed will have to do what steel could not."
+   The first gap. A boost pad before it. Same pit as now.
+   Teaches: speed gets you across, or lift with the thrusters.
+   Build: nothing new (the gap exists). Move it to the front and make it a bit gentler.
+
+3. DEAD HIGHWAY (collapsing bridge)
+   "Nothing on this road is holding on. Do not stop."
+   A long bridge over a pit. Each section falls away about half a second after you touch it.
+   Asks: keep moving. Slowing down is fatal. A nitrogen tank hangs over the middle for a fix.
+   Build: bridge sections that fall as rocks. Medium.
+
+4. BLACK ICE (ice slab)
+   "Ash fell for ten years and froze. The road forgot how to hold you."
+   A stretch of road with almost no grip. Braking does nothing, wheels spin.
+   Asks: ease off the motor, tip the nose with a thruster to hold your line.
+   Build: a low-friction patch of road. Cheap.
+
+5. TAR PITS (mud pit)
+   "The refinery burst long ago. The ground is still thick with it, and hungry."
+   Thick road that drags you almost to a stop.
+   Asks: a boost pad or a nitrogen push to get through. Saving nitrogen from chapter 4 matters.
+   Build: a high-drag patch of road. Cheap.
+
+6. FACTORY FLOOR (conveyor belt)
+   "The machines still run. Every belt is carrying you back where you started."
+   A road that moves backwards under you. First flat, then uphill.
+   Asks: full power the whole way, plus battery management.
+   Build: a surface that pushes the wheels backwards. Cheap to medium.
+
+7. THE DESCENT (death slope)
+   "One way down. All the speed you could want, and one chance to land it."
+   A very long, steep downhill that builds more than 1000 px/s, ending in one huge jump.
+   Asks: manage speed with brake and tipping, land the jump on the wheels. A roof landing is a crash.
+   Build: a long slope piece and a landing. Medium.
+
+8. WIND VALLEY (flying chapter)
+   "Heat rises out of the broken ground. Ride it up. The rings show the way."
+   Updraft vents (invisible columns of rising air, shown by drifting dust) lift you to high ledges.
+   A quarter-pipe throws you high, with tanks floating at the top. Glowing rings along an arc refill you if you fly through them.
+   Asks: use the thrusters well. Free lift saves nitrogen. The rings teach you to aim a flight at a target.
+   Build: vent areas that push up, a curved wall, rings. Medium to hard. Biggest chapter.
+
+9. ROCKFALL PASS
+   "The mountain is coming down to meet you."
+   Boulders roll down a slope toward you. Jump over them or squeeze through a gap. A hit knocks you back, it does not kill you.
+   Build: rolling boulders. Medium.
+
+10. THE WORMHOLE (finale, the end of Earth)
+   "They put it there. It is the only way out. Drive."
+   The old loop, which builds your speed. Then a long run-up to one big ramp, with the portal hanging in the sky past its lip.
+   You launch, use the thrusters to climb, and fly through it. Miss it and you fall into the pit under it: you restart this chapter.
+   Flying through it flashes white, the sky fades to Adrian, and gravity and air change.
+   Asks: everything from before, plus nitrogen kept for the last climb. A nitrogen tank sits just before the ramp.
+   Height: how high the portal hangs is set by testing, so a full tank reaches it with some to spare.
+   Build: the portal (your picture, with a sensor inside it) and the world change on passing it. Medium.
+          The loop and the pit already exist; the ramp is the gap's ramp, longer.
+
+ARRIVAL CARD (on Adrian, once)
+   "ADRIAN. Everything weighs more here, and the sky is a green wall."
+
+ADRIAN, THE NEXT WORLD (from Project Hail Mary: Tau Ceti e)
+Facts you gave me:
+   - Surface gravity 1.4 g (about 13.7 m/s2), 40% stronger than Earth's.
+   - A thick, Venus-like atmosphere, mostly carbon dioxide.
+   - Dense pale-green cloud cover that completely hides the solid surface from orbit.
+   - A super-Earth: 3.93 Earth masses, 1.68 Earth radii. Sunlight is about 1.6 times Earth's.
+What it means for the game:
+   - Gravity 1.4 and thick air. Thick air kills spin fast and the rear wing bites hard (air set above Earth's 1; set by testing).
+   - The car weighs about 11800 on Earth, so about 16500 on Adrian. Both thrusters give 13000. They can tip the car, but they cannot lift it.
+     (To lift the car at 1.4 g each thruster would need about 8250 instead of 6500.)
+     So Adrian is a world of low jumps, hard braking and heavy hills. Gaps there need boost pads and ramps, not thrusters.
+   - Sky: a pale-green wall of cloud, no sharp sun, a glow instead. No mountains showing through.
+   - Ground: your picture, when you add one.
+   - This replaces HEAVY (1.6 g), which was nearly the same idea. The list becomes EARTH, ADRIAN, MOON, MARS. See question 1.
+   - Not part of this story track: planned after it, as its own plan. Until Adrian exists, the portal can lead to the Moon so it can be tested.
+
+SKY ISLANDS: not on Earth. Kept for a later world with low gravity (the Moon), where it feels fair.
+
+BUDGET RULES (so the story is fair)
+- Before each hard chapter, one battery orb and one nitrogen tank sit on the road (as now before the loop and the gap).
+- Every chapter must be passable from a full battery and a full nitrogen tank (that is what you get when you restart), with no tricks.
+- Chapters get harder in order. If a chapter is too hard, nothing else changes: it is one number or one piece.
+
+HOW IT FITS THE GAME TODAY
+- Today the hand-made pieces repeat in slots 8000 px apart (loop, gap, loop, gap). The story replaces that with a list of chapters, in order.
+- Earth is 20000 px long today. Ten chapters need about 65000. Earth gets longer (one number, in worlds.gd).
+- Today the world changes when the car passes a fixed x. The portal moves that moment to the portal: Earth ends exactly where the portal is.
+- Today a death reloads the whole game from the start. The story needs the game to remember the chapter you are in, so a death puts the car back at that chapter's start.
+  Each chapter has a start point a little before its piece, on flat road, so the car never starts mid-obstacle.
+  Orbs and tanks are always in the same places, so they are back when you restart.
+
+BUILD ORDER (one step at a time, you test each)
+ 1. The chapter list and the restart: replace the slot repeat with the ordered list, remember the chapter, restart at its start.
+    Lay out chapters 1 and 2 (no new road types). Title cards with the story lines.
+ 2. Surface chapters (4, 5, 6): ice, tar, conveyor. They share one idea: a patch of road with its own grip or push.
+ 3. Collapsing bridge (3).
+ 4. The Descent (7).
+ 5. Wind Valley (8).
+ 6. Rockfall (9).
+ 7. The portal and the finale (10): ramp, portal, the world change on passing it.
+ 8. Tune: play all the way through, adjust each chapter's difficulty.
+ LATER (own plan): Adrian, the new world: gravity 1.4, thick air, green sky, ground. Then Moon and Mars.
+
+WAITING FOR YOU
+ - The portal picture (you said you will add it). Tell me its file name when it is in assets.
+ - Later: a pale-green cloud sky and a ground picture for Adrian.
+
+QUESTIONS FOR YOU
+ 1. Adrian is a heavy world, like HEAVY. Should Adrian replace HEAVY (my suggestion), or do you want both?
+ 2. On restart the car gets full battery and full nitrogen. Right, or should it be what you had when the chapter began?
+ 3. Each hard chapter gets one battery orb and one nitrogen tank just before it. Is that enough, or should the road be stingier?

@@ -1,0 +1,141 @@
+ROADSTER: ASSET PROMPTS (copy into an image or sound generator)
+
+STYLE LINE (paste at the start of every EARTH image prompt)
+Dark dystopian painted concept art, dying Earth, smoky red-orange sunset light, ember-orange rim lighting, muted charcoal and rust palette, highly detailed, cinematic, no text, no watermark.
+
+BACKGROUNDS (I cut them out myself)
+- BLACK: glowing or light things (portal, ring, ember, ash, spark, light beam, clouds, smoke, pickups).
+- SOLID MAGENTA: dark solid things (boulders, wrecks, ramp, bridge, tree, ruins, pylon, sign).
+- TILES: add "seamless tileable texture, flat side-on view, fills the whole square, no horizon, no sky".
+Format: PNG, short lowercase names. Bigger is fine, smaller is not.
+
+== NEW LOOK: CRIMSON EARTH (replaces the two EARTH sections below, which are the old look) ==
+DONE and in the game: ground_block (the ground; rock_dark is the dark alternative), (road_top was removed: the ground picture now runs to the top edge), backdrop_ruins, sun_eclipse, clouds_red1-3, smoke_column1-2, ruins_near1-2, fog_band, portal, boulder1-3, ring, bridge_slab, bridge_pillar, lava_fall, wreck_car1-2, wreck_truck, guardrail, dead_tree_big, dead_tree_small. NOT DONE yet: ice, tar, belt (as a tile), cliff_wall and ramp (downloaded, not placed), road_sign, sign_earth, pylon, windmill_broken, gear_big, rock_fg1-3, ash, ember, dust_speck.
+Your three pictures set it: a blood-red smoky sky, a black eclipsed sun with an orange rim, skeletal ruined skyscrapers in red haze, cracked black asphalt with glowing molten cracks, rusted wrecks, broken bridges over lava-lit drops, and a portal ring with another world inside. Give the generator those three pictures as a style reference too.
+STYLE LINE (paste at the start of every new EARTH prompt)
+Dark dystopian painted concept art of a dying Earth: blood-red and crimson smoke-filled sky, a black eclipsed sun with a thin orange corona, skeletal ruined skyscrapers in red haze, cracked black asphalt with glowing molten-orange cracks, rusted metal, charcoal volcanic rock, heavy fog, cinematic lighting, highly detailed, painterly, no text, no watermark.
+BACKGROUNDS: BLACK for glowing things | SOLID MAGENTA for dark solid things | SOLID WHITE for dark soft things (smoke) | tiles fill the whole square, flat side-on view, no horizon, no sky.
+
+GROUND AND ROAD (the blocks)
+rock_dark.png 1254x1254 tile | Seamless tileable texture, strictly flat orthographic view straight onto a cliff face of the ground, fills the whole square edge to edge: dark charcoal and near-black volcanic rock in large irregular chunks, thin dark cracks between them, faint rust-brown and dark-red mineral staining, a few small pieces of broken concrete and rusty rebar, matte, the lightest areas only dark grey. No lava, no glow, no fire, no bright colours. No vignette, no border, no frame, no edge shading, no lit outline, no perspective, no isometric, no top face, no horizon, no sky, no single block or cube, no object in the middle: the same even pattern continues to all four edges. (The fill of every block, replacing rock_charcoal.png.)
+road_top.png 2172x724, a strip across the middle | A seamless horizontal strip on a solid black background, the top layer of an old highway cut open and seen strictly from the side: a slab of cracked dark asphalt with a perfectly straight, level top edge, a worn faded yellow line along the top of the slab, then broken dark concrete chunks and rubble hanging under the slab with a few rusty rebar ends and a rusty cable. Dark charcoal and near-black, matte, the lightest areas only dark grey, a faint dark-red tint at most. No lava, no glow, no fire, no bright colours. Strictly flat side view: no perspective, no isometric, no visible top surface, no rounded corners, no shadow or vignette. The strip is about one third of the picture's height, runs from the left edge to the right edge, and its left end continues into its right end. (The road along the top of every hill, replacing road_top.png.)
+cliff_wall.png 512x1024 tile vertical | Seamless vertical tile, a sheer cliff face of dark volcanic rock and broken concrete, rusty rebar and cables hanging, molten-orange lava veins and drips running down, red haze at the bottom. Tiles top to bottom. (The walls of the pits and the quarter-pipe.)
+lava_fall.png 128x512 | A thin stream of glowing molten lava pouring down a cliff, white-orange core, drips and soft glow. Black background. (Decoration on the pit walls.)
+
+THE ROAD CHAPTERS
+ice.png 1024x1024 tile | Seamless tileable, a side-on cut of black glossy ice covered in grey ash, deep cracks, wet reflective sheen picking up red light, faint blue-grey highlights.
+tar.png 1024x1024 tile | Seamless tileable, side-on cut of thick black tar, glossy and wet, slow bubbles, oily dark-red sheen, sticky strands, melting texture.
+belt.png 1024x512 tile sideways | Side view of a rusty steel conveyor belt: dark rubber with thick ridges, rivets, worn metal frame under it, oil stains, orange glow from below. Tiles sideways.
+bridge_slab.png 512x128 | One slab of a broken highway bridge seen from the side: cracked black asphalt top with a worn yellow line edge, thick concrete body, rusty rebar sticking out of both ends, hanging chunks, orange rim light. Magenta background. (Replaces bridge_plank.png.)
+bridge_pillar.png 256x900 | A tall broken concrete bridge pillar with exposed rebar and hanging cables, cracked, rust-stained, orange rim light from the side. Magenta background. (Hangs under the bridge and stands in the pits.)
+ramp.png 1024x256 | A steep launch ramp of rusty steel plates and cracked concrete, rising left to right, red-orange sunset light, side view. Magenta background.
+boulder1.png, boulder2.png, boulder3.png 256x256 | Three volcanic boulders, side view: one rounded, one jagged and angular, one flat heavy slab; dark charcoal with glowing orange cracks, orange rim light from the right. Magenta background.
+ring.png 512x512 | A thin glowing energy ring, mint-teal with a white core, soft glow and tiny sparks, front view, perfectly circular, empty in the middle. Black background.
+
+THE PORTAL (the key picture)
+portal.png 1200x1200 | A colossal circular portal gate, front view, centred, symmetrical: a thick ring made of segmented rusted metal plates and cracked glowing metal, edged with molten orange-white fire and flying sparks; inside it a swirling vortex that opens onto another world, violet and electric blue, with a ringed planet and tall crystal spires far away. Black background.
+
+THE SKY AND THE FAR CITY
+sun_eclipse.png 512x512 | A black disc eclipsing the sun, a thin bright orange-white corona around its edge and soft flares, front view. Black background.
+(replaced by your cloud1-7.png) clouds_red1-3 2172x724 | A bank of heavy dark crimson storm clouds, billowing, with glowing orange underlit edges and darker black-red tops. Black background.
+(replaced by your smoke1-2.png, wide red smoke banks) smoke_column1-2 512x1024 | A tall column of thick black-grey smoke rising and spreading at the top, soft edges. White background.
+fog_band.png 2048x300 | A wide band of low red-grey fog, soft, fading at top and bottom, seamless sideways. Black background.
+ruins_far1.png, ruins_far2.png, ruins_far3.png 1600x700 | A far-away skyline of ruined skyscrapers in red haze: low contrast, soft, dark red-brown silhouettes with a few tiny glowing fires, bottom edge flat. Magenta background.
+(replaced by your tower1-7.png) ruins_near1-3 1200x800 | Closer ruined buildings: skeletal towers with broken floors and exposed rebar, one with a big arch, one half collapsed, one burnt and leaning; dark silhouettes, orange fire glowing in the windows, orange rim light. Magenta background.
+backdrop_ruins.png 2400x1000 | A wide painted panorama with no foreground: a vast ruined red city on the horizon under a smoky blood-red sky, the black eclipsed sun high on the right, columns of black smoke, fog at the base. The bottom edge fades to dark red fog. (Replaces mountain3_solid.png.)
+
+ROADSIDE (props, all side view, dark silhouettes with orange rim light, Magenta background)
+wreck_car1.png ~600 wide | A rusted white sedan resting on its wheels, open trunk, smashed windows, peeling paint.
+wreck_car2.png ~600 wide | A different rusted wrecked hatchback leaning slightly, flat tyre, no windows.
+wreck_truck.png ~900 wide | An abandoned rusted lorry with a broken trailer.
+guardrail.png 512x128 | A bent, broken highway guardrail section on posts, rust, one post snapped.
+sign_earth.png ~400 wide | A rusty red road sign on two posts reading EARTH with a faded globe, bent, leaning.
+road_sign.png ~400 tall | A bent road sign on a leaning post, faded unreadable face.
+dead_tree_big.png ~900 tall | A huge dead leafless tree with long twisted branches, black with orange rim light.
+dead_tree_small.png ~500 tall | A small dead twisted tree.
+pylon.png ~800 wide | A toppled electricity pylon at a diagonal, wires hanging.
+windmill_broken.png ~700 tall | A broken wind turbine on a tall tower, one blade snapped, rusty. (Wind Valley.)
+gear_big.png ~600 | A huge rusted industrial cog wheel half buried, big teeth, oil stains. (Factory Floor.)
+rock_fg1.png, rock_fg2.png, rock_fg3.png ~500 wide | Large dark foreground boulders and rubble heaps, jagged, orange rim light on the top edges.
+
+PARTICLES (black background)
+ash.png 64x64 | One soft grey ash flake. | ember.png 64x64 | One glowing orange ember dot. | dust_speck.png 64x64 | One small pale warm dust speck, soft.
+
+KEEP (unchanged, from the old list): headlight_beam.png, skid_spark.png, dust_puff.png, logo.png, the font. Your three pictures can be used as they are: the key picture with the car and portal is title_bg.png; the broken city and the highway with wrecks are story stills.
+ORDER FOR THE NEW LOOK: 1 rock_crimson + road_top | 2 portal | 3 sun_eclipse, clouds, backdrop_ruins | 4 ruins_far and near | 5 bridge_slab, pillar, boulders, ramp | 6 ice, tar, belt | 7 props, smoke, particles
+
+== EARTH, PER CHAPTER (OLD LOOK, replaced by the crimson list above) ==
+portal.png 1200x1200 | A colossal circular portal, thick ring of molten orange-white fire and cracked glowing metal, inside a swirling vortex of white-gold light with a deep violet edge, sparks and ember trails flying off, front view, centred, symmetrical. Black background.
+road_asphalt.png 1024x1024 tile | Cracked old asphalt and concrete road cut open side-on: layers of broken tarmac, rubble, exposed rusty rebar, dark charcoal with faint orange cracks. Tileable.
+ice.png 1024x1024 tile | Black glossy ice covered in grey ash, deep cracks, wet reflective sheen, faint blue-grey highlights, dark and glassy. Tileable.
+tar.png 1024x1024 tile | Thick black tar, glossy and wet, slow bubbles, oily rainbow sheen, melting texture, sticky strands. Tileable.
+belt.png 1024x512 tile sideways | Side view of a rusty steel conveyor belt: dark rubber surface with thick ridges, rivets, worn metal frame underneath, oil stains, orange glow from below. Tiles sideways.
+bridge_plank.png 512x128 | One broken highway bridge section seen from the side: a slab of cracked concrete, rebar sticking out of both ends, rust, hanging chunks. Magenta background.
+boulder1.png 256x256 | A rounded dark volcanic boulder with glowing orange cracks, side view, lit orange from the right. Magenta background.
+boulder2.png 256x256 | A jagged angular boulder, sharp edges, charcoal, orange rim light, side view. Magenta background.
+boulder3.png 256x256 | A flat, heavy slab-shaped boulder, bare stone, glowing cracks, side view. Magenta background.
+ring.png 512x512 | A thin glowing gold-orange energy ring with soft glow and tiny sparks, front view, perfectly circular, empty in the middle. Black background.
+ramp.png 1024x256 | A steep launch ramp of rusty steel plates and cracked concrete, rising left to right, lit by orange sunset, side view. Magenta background.
+
+== EARTH, THE WORLD AROUND THE ROAD (OLD LOOK, replaced by the crimson list above) ==
+wreck_car.png ~600 wide | A rusted wrecked sedan resting on its wheels, windows smashed, dark silhouette with orange rim light, side view. Magenta background.
+wreck_truck.png ~800 wide | A rusted abandoned lorry with a broken trailer, side view, dark silhouette, orange rim light. Magenta background.
+pylon.png ~800 wide | A toppled electricity pylon lying at a diagonal, wires hanging, side view, dark silhouette. Magenta background.
+road_sign.png ~400 tall | A bent road sign on a leaning post, faded unreadable face, side view, dark silhouette. Magenta background.
+dead_tree.png ~600 tall | A dead, leafless, twisted tree, side view, black silhouette with orange rim light. Magenta background.
+ruin1.png, ruin2.png, ruin3.png ~800 | Three different collapsed skyscraper ruins, broken floors, rebar: one leaning, one cut in half, one almost whole but burnt. Dark silhouettes, orange light from behind. Magenta background.
+smoke_band.png 2048x300 | A wide band of low drifting smoke, light grey-orange, soft edges fading at top and bottom, seamless sideways. Black background.
+ash.png 64x64 | One soft grey ash flake, tiny, slightly irregular. Black background.
+ember.png 64x64 | One glowing orange ember dot with a soft glow. Black background.
+storm_clouds.png 2048x600 | A heavy, dark low storm cloud ceiling with a glowing orange underside, billowing, seamless sideways. Black background.
+
+== THE CAR ==
+headlight_beam.png 512x256 | A soft warm-white light cone spreading to the right, fading to nothing. Black background.
+skid_spark.png 128x128 | A bright yellow-orange spark burst, flying fragments. Black background.
+dust_puff.png 128x128 | A soft grey-brown dust puff. Black background.
+pickup_battery.png 128x128 | A glowing blue energy cell with a lightning bolt, floating, soft glow. Black background. (optional: I draw these by code now)
+pickup_nitrogen.png 128x128 | A glowing mint-teal gas canister with a valve on top, floating, soft glow. Black background. (optional)
+
+== ADRIAN (after the story track) ==
+Style line for Adrian: Alien super-Earth, crushing thick atmosphere, pale-green clouds, diffuse yellow-green glow, muted olive and grey palette, cinematic, no text.
+adrian_sky.png 2400x1350 | A planet's sky entirely filled with thick pale-green cloud layers, no visible sun, only a bright diffuse glow behind the clouds, heavy and oppressive.
+adrian_clouds1.png, adrian_clouds2.png 2172x724 | A bank of dense billowing pale-green clouds lit from behind with soft yellow-green glow. Black background.
+adrian_ground.png 1254x1254 tile | Side-on cut of dense alien rock under huge pressure: dark olive-grey strata, faint pale-green mineral veins, wet from acid mist. Tileable.
+adrian_mist.png 2048x300 | A pale-green low fog bank, soft, seamless sideways. Black background.
+adrian_horizon.png 2172x724 | Faint shapes of huge rock spires and hills far away in thick green fog, low contrast, soft edges.
+
+== MENUS AND STORY ==
+logo.png ~1600x500 | The word ROADSTER in bold angular metallic letters with a glowing ember-orange edge, scratched steel, subtle fire behind it. Black background. (If the generator misspells it, tell me and I draw the lettering with a font.)
+title_bg.png 2400x1350 | A sleek white electric sports roadster seen from the side, parked on a long cracked highway, in front of a huge burning portal hanging in a smoky dark sky, dark sun behind, cinematic.
+story1.png 2400x1350 | The sun going dark: a black disc covering the sun with an orange corona, over a ruined city skyline, smoke.
+story2.png 2400x1350 | A broken city: a collapsed highway overpass and leaning skyscrapers in orange smog, empty road.
+story3.png 2400x1350 | A long cracked highway running to the horizon, a tiny burning ring in the sky at the far end, lonely headlights.
+story4.png 2400x1350 | The white Roadster seen from behind at the start of the road, headlights on, facing the far portal.
+FONT: a free one from Google Fonts (Orbitron, Rajdhani, Exo 2, Audiowide). Send the .ttf file.
+
+== SOUND (OGG, any AI sound or music generator) ==
+MUSIC: replaced by your own track, bg_roadster.mp3 (one track for every world and chapter; the old music_earth, music_finale and music_adrian are removed).
+
+SOUND TIPS: make each one 2 to 3 times longer than needed and trim. For loops, add "seamless loop" and check the join in an editor (Audacity: crossfade the ends). The game bends the engine's pitch with speed, so make it ONE steady note. Keep every effect dry (no big reverb); the game adds space.
+CAR (the Roadster is electric: silky and futuristic, nothing like a petrol engine. Put "NOT a combustion engine" in every car prompt)
+engine_loop.ogg | 4 s seamless loop | The sound of a Tesla Roadster electric motor at a steady cruise, heard from just beside the car: a clean, smooth, high-pitched turbine-like whine around 600 to 900 Hz with a faint second harmonic, a very quiet low hum underneath, and a whisper of tyres and air. Silky, futuristic, spaceship-like, like a jet turbine spooling up slowly. Constant pitch and volume, no gear changes, no revs, no rattle. NOT a petrol engine: no growl, no rumble, no exhaust, no crackle, no buzzing, no distortion, no "grrr".
+thruster_loop.ogg | 2 s seamless loop | A cold compressed-nitrogen gas jet venting steadily, like a spacecraft attitude thruster: a smooth, full-bodied airy hiss with a soft low body underneath, dry and controlled and powerful, with a slight band of tone around 2 to 4 kHz. No fire, no crackle, no crackling roar, no jet-engine scream. Constant level.
+suction_loop.ogg | 2 s seamless loop | Low futuristic electric fans pulling air toward the ground: a smooth low hum around 80 to 140 Hz with a soft airy whoosh over it, like a maglev train or a high-end vacuum motor, steady and slightly resonant, a calm sense of grip. No mechanical rattle, no buzzing, no whine.
+boost.ogg | 1 s | An electric launch surge: a short rising synthetic whoosh with a fast pitch sweep upward, a tiny electric crackle at the very start and a clean air-slice at the end. Punchy, bright, cinematic, like a hyperspace kick. No explosion, no engine roar.
+wheel_rock_loop.ogg | 2 s seamless loop | Rubber tyres rolling at moderate speed over fine gravel and broken asphalt, heard from beside the road: soft crunchy grit with an even rhythm, a faint steady hiss. No engine, no voices, no squeal.
+landing.ogg | 0.6 s | A heavy car landing after a jump: a deep short thud, a tight spring-compression creak, and a brief rattle of loose metal parts, with a very quick decay. No engine, dry.
+EVENTS
+pickup_battery.ogg | 0.5 s | A bright electric zap that rises into a clean chime: a short crackle of charging, then a rising two-note sparkling synth arpeggio. Clean, rewarding, like collecting a power-up. Not harsh, not shrill.
+pickup_nitrogen.ogg | 0.5 s | A short airy hiss of gas releasing, then a soft glassy bell ding. Cool and crisp, lighter and higher than the battery sound.
+crash.ogg | 2 s | A violent car crash in a silent, ruined landscape: a heavy metal impact, crunching and scraping, a bouncing tumble, shards of trim, then one short metallic ring and settling creaks. Dry, no reverb, no explosion.
+glass_break.ogg | 1.5 s | A large curved car roof of glass shattering: one sharp crack, a burst of shards, then many small pieces falling and tinkling on tarmac, fading away.
+bridge_collapse.ogg | 2 s | A heavy concrete bridge slab giving way: a sharp crack, a grinding of rebar and stone, a deep rumble, then chunks falling away with a distant echoing crash far below.
+boulder_rumble_loop.ogg | 3 s seamless loop | A heavy boulder rolling down a rocky mountain slope: a deep, low rolling rumble with irregular gritty bumps and the clatter of small stones. No voices, no explosion.
+portal_swell.ogg | 4 s | A huge rising cosmic swell: it starts as a low deep drone, builds with shimmering choir-like synth pads and a rising tone, a growing whoosh, and ends in a bright, warm burst of light with a soft sparkling tail. Awe, wonder, hope. No drums, no explosion.
+AMBIENCE AND INTERFACE
+ambience_earth_loop.ogg | 30 s seamless loop | A desolate dying Earth: low steady wind over open ruins, distant thunder rolling far away every 8 to 10 seconds, the slow creak of bending metal, and now and then the faint rattle of debris. No birds, no voices, no music. Melancholy and spacious.
+ambience_adrian_loop.ogg | 30 s seamless loop | An alien super-Earth under a crushing atmosphere: a heavy muffled hum, a thick-air pressure drone, a deep slow pulse, the faint distant hiss of acid mist, and strange soft low resonances. Oppressive and claustrophobic. No melody, no voices.
+title_card.ogg | 2 s | A soft, deep cinematic pulse: a sub-bass hit with a long airy tail, minimal, like the opening beat of a film title, with a faint rising shimmer at the end of the tail.
+ui_click.ogg | 0.2 s | A soft, precise, quiet interface click with a tiny low thump, like a high-end touch button. No beep.
+
+ORDER TO MAKE THEM: 1 portal.png | 2 the four road tiles | 3 music and engine sounds | 4 roadside silhouettes and ash | 5 logo, font, title screen

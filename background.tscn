@@ -1,0 +1,232 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://assets/bg_nebula.png" id="1_nebula"]
+[ext_resource type="Texture2D" path="res://assets/bg_planet_a.png" id="2_planet_a"]
+[ext_resource type="Texture2D" path="res://assets/bg_planet_b.png" id="3_planet_b"]
+[ext_resource type="Texture2D" path="res://assets/bg_mist.png" id="4_mist"]
+[ext_resource type="Script" path="res://stars.gd" id="6_stars"]
+[ext_resource type="Script" path="res://background.gd" id="7_background"]
+[ext_resource type="Script" path="res://day_layer.gd" id="8_day"]
+[ext_resource type="Texture2D" path="res://assets/backdrop_ruins.png" id="9_backdrop"]
+[ext_resource type="Texture2D" path="res://assets/cloud1.png" id="c1_cloud"]
+[ext_resource type="Texture2D" path="res://assets/cloud2.png" id="c2_cloud"]
+[ext_resource type="Texture2D" path="res://assets/cloud3.png" id="c3_cloud"]
+[ext_resource type="Texture2D" path="res://assets/cloud4.png" id="c4_cloud"]
+[ext_resource type="Texture2D" path="res://assets/cloud5.png" id="c5_cloud"]
+[ext_resource type="Texture2D" path="res://assets/cloud6.png" id="c6_cloud"]
+[ext_resource type="Texture2D" path="res://assets/cloud7.png" id="c7_cloud"]
+[ext_resource type="Texture2D" path="res://assets/smoke1.png" id="13_smoke1"]
+[ext_resource type="Texture2D" path="res://assets/smoke2.png" id="14_smoke2"]
+[ext_resource type="Texture2D" path="res://assets/tower5.png" id="t5_tower"]
+[ext_resource type="Texture2D" path="res://assets/tower6.png" id="t6_tower"]
+[ext_resource type="Texture2D" path="res://assets/tower7.png" id="t7_tower"]
+[ext_resource type="Texture2D" path="res://assets/fog_band.png" id="17_fog"]
+[ext_resource type="Texture2D" path="res://assets/sun_eclipse.png" id="18_sun"]
+
+[sub_resource type="Gradient" id="Gradient_sky"]
+offsets = PackedFloat32Array(0, 0.3, 0.5, 0.6, 1)
+colors = PackedColorArray(0.01, 0.015, 0.06, 1, 0.05, 0.05, 0.18, 1, 0.2, 0.14, 0.42, 1, 0.26, 0.17, 0.5, 1, 0.1, 0.07, 0.24, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_sky"]
+gradient = SubResource("Gradient_sky")
+width = 4
+height = 256
+fill_from = Vector2(0, 0)
+fill_to = Vector2(0, 1)
+
+[sub_resource type="Gradient" id="Gradient_day"]
+offsets = PackedFloat32Array(0, 0.3, 0.6, 1)
+colors = PackedColorArray(0.04, 0.0, 0.025, 1, 0.22, 0.02, 0.04, 1, 0.34, 0.05, 0.05, 1, 0.14, 0.03, 0.04, 1)
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_day"]
+gradient = SubResource("Gradient_day")
+width = 4
+height = 256
+fill_from = Vector2(0, 0)
+fill_to = Vector2(0, 1)
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_add"]
+blend_mode = 1
+
+[node name="Background" type="Node2D"]
+script = ExtResource("7_background")
+
+[node name="SkyGradient" type="CanvasLayer" parent="."]
+layer = -10
+
+[node name="Fill" type="TextureRect" parent="SkyGradient"]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("GradientTexture2D_sky")
+expand_mode = 1
+
+[node name="StarsLayer" type="Parallax2D" parent="."]
+scroll_scale = Vector2(0.02, 0.02)
+repeat_size = Vector2(1152, 648)
+repeat_times = 3
+
+[node name="Stars" type="Node2D" parent="StarsLayer"]
+script = ExtResource("6_stars")
+
+[node name="NebulaLayer" type="Parallax2D" parent="."]
+scroll_scale = Vector2(0.05, 0.05)
+repeat_size = Vector2(1400, 0)
+repeat_times = 3
+
+[node name="Nebula" type="Sprite2D" parent="NebulaLayer"]
+material = SubResource("CanvasItemMaterial_add")
+position = Vector2(-14, -16)
+texture = ExtResource("1_nebula")
+centered = false
+
+[node name="PlanetsLayer" type="Parallax2D" parent="."]
+scroll_scale = Vector2(0.08, 0.08)
+repeat_size = Vector2(1800, 0)
+repeat_times = 3
+
+[node name="PlanetA" type="Sprite2D" parent="PlanetsLayer"]
+position = Vector2(178, 217)
+texture = ExtResource("2_planet_a")
+
+[node name="PlanetB" type="Sprite2D" parent="PlanetsLayer"]
+position = Vector2(1078, 127)
+texture = ExtResource("3_planet_b")
+
+[node name="MistLayer" type="Parallax2D" parent="."]
+scroll_scale = Vector2(0.25, 0.25)
+repeat_size = Vector2(1086, 0)
+repeat_times = 4
+
+[node name="Mist" type="Sprite2D" parent="MistLayer"]
+material = SubResource("CanvasItemMaterial_add")
+position = Vector2(-69, 111)
+texture = ExtResource("4_mist")
+centered = false
+
+[node name="DaySky" type="CanvasLayer" parent="."]
+layer = -9
+
+[node name="Fade" type="Control" parent="DaySky"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Fill" type="TextureRect" parent="DaySky/Fade"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+texture = SubResource("GradientTexture2D_day")
+expand_mode = 1
+
+[node name="Backdrop" type="Node2D" parent="DaySky/Fade"]
+script = ExtResource("8_day")
+kind = "backdrop"
+backdrop_texture = ExtResource("9_backdrop")
+backdrop_bottom = 0.72
+
+[node name="Sun" type="Node2D" parent="DaySky/Fade"]
+script = ExtResource("8_day")
+kind = "sun"
+sun_texture = ExtResource("18_sun")
+sun_at = Vector2(0.835, 0.1)
+sun_width = 120.0
+
+[node name="CloudsFar" type="Parallax2D" parent="."]
+scroll_scale = Vector2(0.06, 0.06)
+repeat_size = Vector2(1800, 0)
+repeat_times = 4
+autoscroll = Vector2(-6, 0)
+
+[node name="Clouds" type="Node2D" parent="CloudsFar"]
+script = ExtResource("8_day")
+tile_width = 1800.0
+seed_value = 3
+pictures = Array[Texture2D]([ExtResource("c1_cloud"), ExtResource("c3_cloud"), ExtResource("c5_cloud"), ExtResource("c7_cloud")])
+picture_width = 620.0
+base_y = 150.0
+height = 70.0
+count = 3
+tint = Color(0.85, 0.65, 0.65, 0.6)
+
+[node name="SmokeFar" type="Parallax2D" parent="."]
+scroll_scale = Vector2(0.1, 0.1)
+repeat_size = Vector2(1700, 0)
+repeat_times = 4
+
+[node name="Smoke" type="Node2D" parent="SmokeFar"]
+script = ExtResource("8_day")
+tile_width = 1700.0
+seed_value = 11
+pictures = Array[Texture2D]([ExtResource("13_smoke1"), ExtResource("14_smoke2")])
+picture_width = 700.0
+count = 2
+base_y = 400.0
+rest_on_screen_bottom = true
+bottom_gap = 150.0
+tint = Color(1, 0.85, 0.85, 0.7)
+
+[node name="CloudsNear" type="Parallax2D" parent="."]
+scroll_scale = Vector2(0.18, 0.18)
+repeat_size = Vector2(2000, 0)
+repeat_times = 4
+autoscroll = Vector2(-14, 0)
+
+[node name="Clouds" type="Node2D" parent="CloudsNear"]
+script = ExtResource("8_day")
+tile_width = 2000.0
+seed_value = 8
+pictures = Array[Texture2D]([ExtResource("c2_cloud"), ExtResource("c4_cloud"), ExtResource("c6_cloud")])
+picture_width = 460.0
+base_y = 230.0
+height = 90.0
+count = 4
+tint = Color(1, 0.9, 0.88, 0.85)
+
+[node name="RuinsNear" type="Parallax2D" parent="."]
+scroll_scale = Vector2(0.28, 0.28)
+repeat_size = Vector2(2400, 0)
+repeat_times = 4
+
+[node name="Ruins" type="Node2D" parent="RuinsNear"]
+script = ExtResource("8_day")
+tile_width = 2400.0
+seed_value = 5
+pictures = Array[Texture2D]([ExtResource("t5_tower"), ExtResource("t6_tower"), ExtResource("t7_tower")])
+picture_width = 300.0
+count = 4
+base_y = 440.0
+rest_on_screen_bottom = true
+bottom_gap = 0.0
+equal_area = true
+tint = Color(0.82, 0.64, 0.68, 1)
+fill_below = Color(0, 0, 0, 0)
+
+[node name="FogNear" type="Parallax2D" parent="."]
+scroll_scale = Vector2(0.4, 0.4)
+repeat_size = Vector2(2400, 0)
+repeat_times = 4
+autoscroll = Vector2(-10, 0)
+
+[node name="Fog" type="Node2D" parent="FogNear"]
+script = ExtResource("8_day")
+tile_width = 2400.0
+seed_value = 2
+pictures = Array[Texture2D]([ExtResource("17_fog")])
+picture_width = 1300.0
+count = 2
+base_y = 470.0
+rest_on_screen_bottom = true
+bottom_gap = 0.0
+tint = Color(1, 0.8, 0.8, 0.6)

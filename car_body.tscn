@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://bw764maevdfj"]
+
+[ext_resource type="Texture2D" uid="uid://dckxyrx16sy4a" path="res://assets/Sleek White Tesla-Style Car Body Shell.png" id="1_6stkd"]
+
+[ext_resource type="PackedScene" path="res://thruster.tscn" id="2_thruster"]
+[ext_resource type="PackedScene" path="res://fan.tscn" id="3_fan"]
+[ext_resource type="PackedScene" path="res://spoiler.tscn" id="4_spoiler"]
+[ext_resource type="PackedScene" path="res://canopy.tscn" id="5_canopy"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_body"]
+friction = 0.0
+
+[node name="CarBody" type="RigidBody2D" unique_id=1912019063]
+physics_material_override = SubResource("PhysicsMaterial_body")
+
+[node name="sprite-image" type="Sprite2D" parent="." unique_id=1874588554]
+position = Vector2(-0.85, -16.5)
+scale = Vector2(0.1, 0.1)
+texture = ExtResource("1_6stkd")
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1108626437]
+position = Vector2(-0.85, -24.6)
+scale = Vector2(0.1, 0.1)
+polygon = PackedVector2Array(-316, -233, -468, -206, -473, -206, -687, -147, -687, -146, -1020, -91, -1022, -91, -991, -23, -991, -14, -1017, 82, -1017, 85, -1054, 114, -1054, 124, -995, 211, -995, 213, -951, 246, -951, 247, -857, 257, -856, 257, -880, 165, -881, 165, -857, 64, -857, 62, -826, 21, -826, 19, -777, -19, -777, -20, -683, -48, -683, -49, -578, -31, -575, -31, -527, 1, -525, 1, -489, 44, -488, 44, -459, 131, -458, 131, -460, 181, -460, 188, -482, 259, -482, 260, 383, 258, 489, 258, 469, 166, 469, 154, 493, 69, 493, 67, 560, -7, 560, -8, 662, -45, 662, -46, 762, -31, 765, -31, 817, 2, 819, 2, 855, 42, 856, 42, 891, 137, 892, 137, 873, 259, 873, 260, 992, 240, 994, 240, 997, 208, 997, 203, 1068, 82, 1069, 82, 1040, 46, 1040, 45, 953, -16, 953, -17, 763, -102, 763, -103, 656, -118, 629, -118, 328, -81, 215, -81, -126, -106, -135, -106, -287, -131, -292, -131, -381, -159, -383, -159, -275, -204, -274, -204, -316, -234)
+
+[node name="BackThruster" parent="." instance=ExtResource("2_thruster")]
+position = Vector2(-96, 4)
+rotation = -1.5707964
+show_nozzle = false
+
+[node name="FrontThruster" parent="." instance=ExtResource("2_thruster")]
+position = Vector2(96, 4)
+rotation = -1.5707964
+action = &"thrust_front"
+show_nozzle = false
+
+[node name="RearFan" parent="." instance=ExtResource("3_fan")]
+position = Vector2(-35, 0)
+
+[node name="FrontFan" parent="." instance=ExtResource("3_fan")]
+position = Vector2(35, 0)
+
+[node name="Spoiler" parent="." instance=ExtResource("4_spoiler")]
+position = Vector2(-92, -28.9)
+
+[node name="Canopy" parent="." instance=ExtResource("5_canopy")]

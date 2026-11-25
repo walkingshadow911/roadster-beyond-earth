@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://c84880ql8rb51"]
+
+[ext_resource type="Script" uid="uid://b41pon84u5va" path="res://track.gd" id="1_wtcfe"]
+[ext_resource type="PackedScene" path="res://background.tscn" id="2_background"]
+[ext_resource type="PackedScene" path="res://car.tscn" id="2_car"]
+[ext_resource type="PackedScene" path="res://hud.tscn" id="5_hud"]
+[ext_resource type="Script" path="res://worlds.gd" id="7_worlds"]
+[ext_resource type="Script" path="res://sounds.gd" id="9_sounds"]
+[ext_resource type="PackedScene" path="res://touch_controls.tscn" id="8_touch"]
+[ext_resource type="Script" uid="uid://i3ife2cqwbq" path="res://camera.gd" id="4_0hol4"]
+
+[node name="Node2D" type="Node2D" unique_id=745035575 node_paths=PackedStringArray("target")]
+script = ExtResource("1_wtcfe")
+target = NodePath("Car/CarBody")
+
+[node name="Background" parent="." instance=ExtResource("2_background")]
+
+[node name="Ground" type="Node2D" parent="."]
+
+[node name="HandMade" type="Node2D" parent="."]
+
+[node name="Car" parent="." instance=ExtResource("2_car")]
+position = Vector2(300, 395)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1374720741 node_paths=PackedStringArray("target")]
+script = ExtResource("4_0hol4")
+target = NodePath("../Car/CarBody")
+
+[node name="Worlds" type="Node" parent="." node_paths=PackedStringArray("target", "car")]
+script = ExtResource("7_worlds")
+target = NodePath("../Car/CarBody")
+car = NodePath("../Car")
+
+[node name="Hud" parent="." instance=ExtResource("5_hud")]
+
+[node name="TouchControls" parent="." instance=ExtResource("8_touch")]
+
+[node name="Sounds" type="Node" parent="."]
+script = ExtResource("9_sounds")

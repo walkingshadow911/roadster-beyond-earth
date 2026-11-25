@@ -1,0 +1,35 @@
+[gd_scene format=3]
+
+[ext_resource type="Texture2D" path="res://assets/ground_block.png" id="1_ground"]
+[ext_resource type="Script" path="res://loop.gd" id="3_loop"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_road"]
+friction = 1.5
+
+[node name="Loop" type="Node2D"]
+script = ExtResource("3_loop")
+
+[node name="Fill" type="Polygon2D" parent="."]
+texture_repeat = 2
+texture = ExtResource("1_ground")
+
+[node name="Glow" type="Line2D" parent="."]
+width = 12.0
+default_color = Color(1, 0.3, 0.1, 0.18)
+joint_mode = 2
+
+[node name="Edge" type="Line2D" parent="."]
+width = 2.0
+default_color = Color(1, 0.45, 0.15, 0.45)
+joint_mode = 2
+antialiased = true
+
+[node name="FirstHalf" type="StaticBody2D" parent="."]
+collision_layer = 2
+collision_mask = 0
+physics_material_override = SubResource("PhysicsMaterial_road")
+
+[node name="SecondHalf" type="StaticBody2D" parent="."]
+collision_layer = 4
+collision_mask = 0
+physics_material_override = SubResource("PhysicsMaterial_road")

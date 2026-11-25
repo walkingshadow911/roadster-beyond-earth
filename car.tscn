@@ -1,0 +1,31 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://car.gd" id="1_car"]
+[ext_resource type="PackedScene" uid="uid://dhqrot5tldx3d" path="res://RearWheel.tscn" id="2_rear"]
+[ext_resource type="PackedScene" uid="uid://bx2ykpexjapmv" path="res://FrontWheel.tscn" id="3_front"]
+[ext_resource type="PackedScene" uid="uid://bw764maevdfj" path="res://car_body.tscn" id="4_body"]
+
+[node name="Car" type="Node2D"]
+script = ExtResource("1_car")
+
+[node name="RearWheel" parent="." instance=ExtResource("2_rear")]
+position = Vector2(-67.45, 0)
+
+[node name="FrontWheel" parent="." instance=ExtResource("3_front")]
+position = Vector2(67.45, 0)
+
+[node name="CarBody" parent="." instance=ExtResource("4_body")]
+
+[node name="RearSuspension" type="GrooveJoint2D" parent="."]
+position = Vector2(-67.45, -10)
+node_a = NodePath("../CarBody")
+node_b = NodePath("../RearWheel")
+length = 25.0
+initial_offset = 10.0
+
+[node name="FrontSuspension" type="GrooveJoint2D" parent="."]
+position = Vector2(67.45, -10)
+node_a = NodePath("../CarBody")
+node_b = NodePath("../FrontWheel")
+length = 25.0
+initial_offset = 10.0
